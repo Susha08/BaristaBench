@@ -1,0 +1,22 @@
+# Ignore data and outputs
+data/
+*.zip
+*.tar.gz
+*.gz
+*.7z
+*.csv
+*.sqlite
+
+# Python
+*.pyc
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
